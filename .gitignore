@@ -1,0 +1,47 @@
+﻿# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Android secrets
+android/local.properties
+android/key.properties
+*.jks
+*.keystore
+
+# iOS
+ios/Flutter/.last_build_id
+ios/Pods/
+
+# Private keys and service accounts
+service-account*.json
+*service-account*.json
+
+# Kotlin temporary files
+.kotlin/
+android/.kotlin/
+
+# Sentry local configuration
+sentry.properties
+
+# Local executable tools
+sentry-wizard.exe
+
+# Private security audit reports
+SECURITY_AUDIT*.md
+
+# Sentry credentials
+sentry.properties

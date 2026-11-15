@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "638572529163",
+    "project_id": "playzone-app-49627",
+    "storage_bucket": "playzone-app-49627.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638572529163:android:4bb96aaf0974773387a90e",
+        "android_client_info": {
+          "package_name": "com.example.playzone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYSYovMPvAwod3jLRbN4sQAEj1EPIfwvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
